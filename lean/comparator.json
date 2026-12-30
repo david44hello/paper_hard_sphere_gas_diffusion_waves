@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "DiffusionWaves.Results.theorem_1_1",
+    "DiffusionWaves.Results.theorem_1_2",
+    "DiffusionWaves.Results.theorem_1_3",
+    "DiffusionWaves.Results.corollary_1_4",
+    "DiffusionWaves.Results.theorem_2_2",
+    "DiffusionWaves.Results.proposition_4_1_class",
+    "DiffusionWaves.Results.proposition_4_1_mass",
+    "DiffusionWaves.Results.proposition_4_1_momentum",
+    "DiffusionWaves.Results.theorem_6_1",
+    "DiffusionWaves.Results.proposition_6_2_class",
+    "DiffusionWaves.Results.proposition_6_2_momentum",
+    "DiffusionWaves.Results.corollary_7_2",
+    "DiffusionWaves.Results.theorem_8_1",
+    "DiffusionWaves.Results.theorem_8_5",
+    "DiffusionWaves.Results.theorem_8_5_optimal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

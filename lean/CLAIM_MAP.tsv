@@ -1,0 +1,53 @@
+paper_claim	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1	DiffusionWaves.Results.theorem_1_1	PROVED	Any Maxwellian M with positive density and temperature and any mean velocity. Existence, uniqueness, the bound for all times and convergence, uniformly in x. The bound depends only on p, M, P and h.	yes
+Theorem 1.2	DiffusionWaves.Results.theorem_1_2	PROVED	Parts (i) and (ii) and both consequences that are printed with them. C depends only on p, M, P and h.	yes
+Theorem 1.3 (Theorem 7.1)	DiffusionWaves.Results.theorem_1_3	PROVED	The viscosity and the heat conduction are defined by the linearized collision operator. The theorem says that they exist and are unique. Existence and uniqueness of the solution are part of the statement.	yes
+Corollary 1.4	DiffusionWaves.Results.corollary_1_4	PROVED	Solutions on [t₀, 0] for every t₀ ≤ 0. Equality almost everywhere at each time.	yes
+Theorem 2.2	DiffusionWaves.Results.theorem_2_2	PROVED	Any mean velocity of M. The two numbers do not depend on the norm of the datum.	yes
+Proposition 4.1 (i)	DiffusionWaves.Results.proposition_4_1_class	PROVED	c and C depend only on p and M. The datum depends on h and t. The bound holds for every solution with this datum, and Theorem 1.1 gives one.	yes
+Proposition 4.1 (ii)	DiffusionWaves.Results.proposition_4_1_mass	PROVED	Any mean velocity of M. c depends on the solution.	yes
+Proposition 4.1 (iii)	DiffusionWaves.Results.proposition_4_1_momentum	PROVED	The index i counts from zero in Lean, so i ≠ 0 are the two directions parallel to the layers.	yes
+Theorem 6.1	DiffusionWaves.Results.theorem_6_1	PROVED	Any mean velocity of M. C depends only on p, M, P, h and K₀. The bound K₀ holds for the absolute value of each of the five components.	yes
+Proposition 6.2 (i)	DiffusionWaves.Results.proposition_6_2_class	PROVED	The datum depends on t. The bound holds for every solution with this datum, and Theorem 1.1 gives one.	yes
+Proposition 6.2 (ii)	DiffusionWaves.Results.proposition_6_2_momentum	PROVED	c depends on the solution. The index i counts from zero in Lean, so i ≠ 0 are the two directions parallel to the layers.	yes
+Corollary 7.2	DiffusionWaves.Results.corollary_7_2	PROVED	One function of the five numbers for each p.	yes
+Theorem 8.1	DiffusionWaves.Results.theorem_8_1	PROVED	The entropy of the datum relative to M is at most h, so it is finite. All α ∈ [0, 1], the mirror and the diffuse wall included. Existence, uniqueness, both bounds and convergence. In Lean the datum is a measurable nonnegative function on the whole space, and only its values for x > 0 matter.	yes
+Theorem 8.5, the bound	DiffusionWaves.Results.theorem_8_5	PROVED	One constant for all these data and all α. C depends only on p, M, P and h.	yes
+Theorem 8.5, the exponent	DiffusionWaves.Results.theorem_8_5_optimal	PROVED	c depends only on p and M, and the bound for λ does not depend on α. The bound holds for every solution with this datum, and Theorem 8.1 gives one.	yes
+Theorem 1.5 (Theorem 10.1)	none	NOT IN LEAN	The one sound wave above a wall that is not a mirror.	no
+Proposition 5.14	none	NOT IN LEAN	One datum for which the rate t^(−1/4) is almost attained at arbitrarily late times.	no
+Theorems 9.1, 9.2 and 9.3	none	NOT IN LEAN	The rates and the three waves for the compressible Navier–Stokes equations on the line.	no
+Theorems 10.2 and 10.3	none	NOT IN LEAN	The two rates above a wall that is not a mirror.	no
+Theorems 16.1 and 16.2	none	NOT IN LEAN	The rates and the one wave for the compressible Navier–Stokes equations above a wall.	no
+Lemma 2.1	DiffusionWaves.entropy_line	PROVED	The entropy relative to M does not increase and controls the entropy production. For M with the mean velocity zero.	no
+Lemma 4.2	DiffusionWaves.close_of_little_production	PROVED	Little entropy production in a long time interval means that the gas is close to M at its end. For M with the mean velocity zero. The numbers depend on the bounds for the norm and the entropy of the datum.	no
+Proposition 4.1, its proof	DiffusionWaves.shearFlux_young	PROVED	For one distribution of velocities with entropy production D, the absolute value of the flux of the momentum parallel to the layers is at most A/k + k D for every k > 0. The number A depends only on p and on a bound for the norm.	no
+Lemma 5.1	DiffusionWaves.stays_near	PROVED	A gas that is near M stays near M for a time of the length one. For M with the mean velocity zero.	no
+Lemma 5.2	DiffusionWaves.split_exists	PROVED	A splitting into a rough part and a smooth part with the bounds in the structure Split. The uniqueness of the rough part is not stated.	no
+Lemma 5.3	DiffusionWaves.energy_bounds	PROVED	The energy of the smooth part of a splitting with the bounds in Split.	no
+Lemma 5.4	DiffusionWaves.sup_bounds	PROVED	The distance to M is controlled by the mean dissipation in the near past, which contains a part that decays exponentially from the beginning. For a splitting with the bounds in Split.	no
+Lemma 5.6	DiffusionWaves.fluid_bounds	PROVED	The fluid equations and the estimates from (R0) to (R4) used here, in the form NearBounds. The guide names what is left out.	no
+Lemma 5.7	DiffusionWaves.entropy_smooth	PROVED	Estimates for the entropy and for products of derivatives, for each flow with NearBounds and small N.	no
+Lemma 5.8, meetings	DiffusionWaves.meetings	PROVED	The space-time integrals of products of waves with different speeds are bounded, for each flow with NearBounds and small N.	no
+Lemma 5.9	DiffusionWaves.sup_by_Y	PROVED	The bound for the supremum with q = 20, for each flow with NearBounds, small N and little dissipation in the interval.	no
+Proposition 5.10	DiffusionWaves.one_stage	PROVED	One stage of the decay with q = 20, for each flow with NearBounds, small N and little dissipation in the interval.	no
+Corollary 5.11	DiffusionWaves.all_stages	PROVED	All stages with q = 20, for each flow with NearBounds that is small enough at the beginning. That N does not jump (NoJump) is a hypothesis here, and it is proved for the gas.	no
+Lemma 5.12	DiffusionWaves.sound_becomes_steep	PROVED	The integral of r₊⁴ + r₋⁴ over a time window of the length Θ is at most C (Θ B)^(1/2), for each flow with NearBounds whose number N is at most B there, B small and at least Θ^(−1/3). The dissipation in the window need not be small.	no
+Lemma 6.4	DiffusionWaves.backDensity_bounds	PROVED	The bounds for the backward density. It exists by DiffusionWaves.exists_backDensity, if all mixed derivatives of the drift are bounded. This holds for the drifts used here.	no
+Section 6.1	DiffusionWaves.gas_late	PROVED	The bounds for late times that are used here, in the form LateFlow. It contains the form of the errors in Lemma 6.3.	no
+Section 7, constants of the gas	DiffusionWaves.exists_gasPar	PROVED	The viscosity and the heat conduction exist. They are unique by DiffusionWaves.gasPar_unique.	no
+Proposition 7.6	DiffusionWaves.fluid_becomes_waves	PROVED	The fluid becomes the waves. The bounds LateFlow and QuietFlow, the order t^(−1/2) of the amplitude, the integrability of the five waves, the bound for their integrals over intervals and the convergence of their total integrals are hypotheses here, and they are proved for the gas.	no
+Section 8, uniqueness	DiffusionWaves.wall_unique	PROVED	Uniqueness above the wall.	no
+Section 8, existence	DiffusionWaves.wall_local	PROVED	Local existence above the wall, for a time that does not depend on α.	no
+Section 8, entropy	DiffusionWaves.wall_entropy	PROVED	The entropy relative to M does not increase above the wall, after Darrozès and Guiraud, and it controls the entropy production.	no
+Lemma 8.2	DiffusionWaves.wall_collisions	PROVED	Collisions in a strip whose width is at least one, along a path that stays above the wall, and the particles that hit the wall.	no
+Theorem 8.1, the bound	DiffusionWaves.wall_growth	PROVED	The growth in bounded times. The bound for all times is DiffusionWaves.wall_bound in Wall/UniformBound.lean. The numbers do not depend on α.	no
+Theorem 8.1, convergence	DiffusionWaves.wall_close	PROVED	Little entropy production in a long time interval means that the gas above the wall is close to M at its end.	no
+Lemma 8.7, the inequality	DiffusionWaves.korn_square	PROVED	A weak form of Korn's inequality on squares, for square integrable functions. In the proof of wall_scales it gives a bound by the entropy production, for the five coefficients used there and not for the printed ones of the orthogonal projection.	no
+Lemma 8.8	DiffusionWaves.wall_scales	PROVED	At a good time the gas is close to M in the mean on unit squares, if it was near M in the time window before. Estimates like those of Lemma 8.6 are steps in its proof.	no
+Lemma 8.9	DiffusionWaves.wall_back	PROVED	If the gas was near M for a time S, its distance to M contracts, up to the mean distance on unit squares and the entropy production.	no
+Cited: Carleman's representation	GasFollowsEuler.carleman_representation	PROVED	In the form of Zhu, (4.1), for the hard-sphere gain term of two nonnegative measurable functions.	no
+Cited: Zhu, Lemma 4.1	GasFollowsEuler.gain_loss	PROVED	⟨v⟩^p times the gain term is at most the norm of F times the sum of (1 − η) times the collision frequency and a remainder from large velocities.	no
+Cited: Bouchut and Desvillettes, Theorem 2.1	GasFollowsEuler.gain_regularity	PROVED	One derivative in L² for hard spheres in dimension three, α = 1, for g ≥ 0 with ∫ (1 + |v|)⁴ g² dv < ∞, stated for differences of translates.	no
+Cited: Cercignani, Illner and Pulvirenti, Chapter 3	GasFollowsEuler.boltzmann_equation_solutions	PROVED	Positive measurable solutions of Boltzmann's functional equation with finite mass and energy are Maxwellians, and measurable collision invariants are the classical ones.	no
+Cited: Golse, Lions, Perthame and Sentis	GasFollowsEuler.velocity_averaging	PROVED	Velocity averaging for free transport on the line, for nonnegative functions with a common bound that converge weakly-*, and continuous test functions of v with compact support.	no
